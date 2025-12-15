@@ -113,4 +113,5 @@ Successful Response:
 
 # Sample curl command (using curl.exe on Windows):for running backened server with public url
 
-curl.exe -X POST -F "file=@C:\Users\salon\OneDrive\Desktop\AI_Powered\test_request.png" https://c2d6038de1f3.ngrok-free.app/schedule 
+curl.exe -X POST -F "file=@C:\Users\OneDrive\Desktop\AI_Powered\test_request.png" https://c2d6038de1f3.ngrok-free.app/schedule 
+
